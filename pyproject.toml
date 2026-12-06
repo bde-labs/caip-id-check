@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caip-id-check"
+version = "0.1.0"
+description = "Validate CAIP identifiers and manifests offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+keywords = ["caip-2", "caip-10", "caip-19", "eip-55", "blockchain", "validator"]
+
+[project.scripts]
+caip-id-check = "caip_id_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/caip-id-check"
+Repository = "https://github.com/bde-labs/caip-id-check"
+Issues = "https://github.com/bde-labs/caip-id-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["caip_id_check*"]

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B -m caip_id_check.cli samples/valid_manifest.json
+python3 -B -m caip_id_check.cli samples/valid_ids.txt
+status=0
+python3 -B -m caip_id_check.cli samples/broken_manifest.json || status=$?
+[[ "$status" -eq 1 ]]
+python3 -B -m caip_id_check --version
+if find . \( -type d -name __pycache__ -o -type f -name '*.pyc' \) -print | grep -q .; then
+  printf '%s\n' 'Unexpected Python bytecode found' >&2
+  exit 1
+fi

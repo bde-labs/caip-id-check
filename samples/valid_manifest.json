@@ -1,0 +1,15 @@
+[
+  "eip155:1",
+  "eip155:0:0x839395e20bbB182fa440d08F850E6c7A8f6F0780",
+  "eip155:1:0x22227A31dd842196A246d8f3b775998560eAa61d",
+  "eip155:1/slip44:60",
+  "eip155:1/erc20:0x6b175474e89094c44da98b954eedeac495271d0f",
+  "eip155:1/erc721:0x06012c8cf97BEaD5deAe237070F9587f8E7A266d/771769",
+  "bip122:000000000019d6689c085ae165831e93",
+  "bip122:000000000019d6689c085ae165831e93:bc1qwz2lhc40s8ty3l5jg3plpve3y3l82x9l42q7fk",
+  "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+  "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp:7S3P4HxJpyyigGzodYwHtCxZyUQe9JiBMHyRWXArAaKv",
+  "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "cosmos:cosmoshub-3/slip44:118",
+  "hedera:mainnet/nft:0.0.55492/12"
+]
