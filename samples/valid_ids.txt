@@ -1,0 +1,6 @@
+# Example identifiers
+eip155:1
+eip155:137:0x0495766cD136138Fc492Dd499B8DC87A92D6685b
+bip122:000000000019d6689c085ae165831e93/slip44:0
+solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/nft:Fz6LxeUg5qjesYX3BdmtTwyyzBtMxk644XiTqU5W3w9w
+starknet:SN_GOERLI
