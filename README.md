@@ -1,3 +1,5 @@
+# caip-id-check
+
 CAIP ID Check validates chain, account, and asset identifiers before they enter a manifest.
 
 [![Checks](https://github.com/bde-labs/caip-id-check/actions/workflows/checks.yml/badge.svg)](https://github.com/bde-labs/caip-id-check/actions/workflows/checks.yml) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen) ![MIT](https://img.shields.io/badge/license-MIT-blue)
